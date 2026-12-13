@@ -3,56 +3,166 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0d0d0d">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="proofd ist eine iOS-App für tägliche Quests in geschlossenen Freundesgruppen: Aufgabe erledigen, Beweis aufnehmen, die Crew stimmt ab.">
+  <meta name="description" content="proofd ist eine iOS-App für geschlossene Freundes-Crews: jeden Tag drei Quests, Beweis per Foto oder Video, die Crew stimmt ab.">
   <title>proofd – Tägliche Quests. Echte Beweise.</title>
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" href="logo.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="wrap">
-    <img class="hero-logo" src="logo.png" alt="proofd-Logo" width="96" height="96">
-    <h1>proofd</h1>
-    <p class="lead">Tägliche Quests. Echte Beweise. Für geschlossene Freundesgruppen auf dem iPhone.</p>
-    <p>Du löst mit deiner Crew Aufgaben im echten Leben, hältst sie als Foto oder kurzes Video fest und die anderen stimmen ab, ob sie zählen.</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">proofd</a>
+      <nav aria-label="Seiten">
+        <a class="how" href="#ablauf">So läuft’s</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
 
-    <ul class="features">
-      <li>
-        <h2>Private Crews</h2>
-        <p>In eine private Crew kommt man nur per Einladung.</p>
-      </li>
-      <li>
-        <h2>Daily Quests</h2>
-        <p>Jeden Tag bis zu drei neue Quests in verschiedenen Schwierigkeitsstufen.</p>
-      </li>
-      <li>
-        <h2>Beweis per Kamera</h2>
-        <p>Foto oder kurzes Video, direkt in der App aufgenommen.</p>
-      </li>
-      <li>
-        <h2>Abstimmung</h2>
-        <p>Die Crew bestätigt oder lehnt ab. Ohne Entscheidung zählt der Beweis nach 24 Stunden.</p>
-      </li>
-      <li>
-        <h2>Punkte und Streaks</h2>
-        <p>Rangliste innerhalb der Crew, Wochenpunkte und Serien.</p>
-      </li>
-      <li>
-        <h2>Melden und Blockieren</h2>
-        <p>Unangemessene Inhalte lassen sich melden, Personen blockieren.</p>
-      </li>
-    </ul>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <h1>Gemacht? <span>Zeig’s.</span></h1>
+        <p class="lead">proofd gibt deiner Freundes-Crew jeden Tag drei Quests fürs echte Leben. Du hältst den Beweis mit der Kamera fest, die anderen stimmen ab, ob er zählt.</p>
+        <div class="actions">
+          <a class="button" href="#ablauf">So läuft ein Tag</a>
+          <a class="text-link" href="support.html">Fragen? Support</a>
+        </div>
+        <p class="status">App fürs iPhone, derzeit in einer geschlossenen privaten Testphase</p>
+      </div>
+
+      <figure class="proof">
+        <div class="proof-head"><span><strong>Locker</strong> · 10 Punkte</span><span>Beispiel</span></div>
+        <p class="proof-title">Abendhimmel</p>
+        <p class="proof-task">Fang den Himmel von heute ein, ungefiltert.</p>
+        <svg class="photo" viewBox="0 0 360 300" role="img" aria-label="Gezeichneter Abendhimmel über Hausdächern">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#26344a"/>
+              <stop offset="0.55" stop-color="#8d6a72"/>
+              <stop offset="0.8" stop-color="#e58a55"/>
+              <stop offset="1" stop-color="#f6b56b"/>
+            </linearGradient>
+          </defs>
+          <rect width="360" height="300" fill="url(#sky)"/>
+          <circle cx="236" cy="226" r="30" fill="#ffd9a0"/>
+          <g fill="#c7786a" opacity="0.75">
+            <rect x="28" y="118" width="150" height="10" rx="5"/>
+            <rect x="62" y="134" width="88" height="8" rx="4"/>
+            <rect x="196" y="92" width="120" height="9" rx="4.5"/>
+          </g>
+          <g fill="#f2a468" opacity="0.8">
+            <rect x="120" y="178" width="132" height="7" rx="3.5"/>
+            <rect x="262" y="164" width="76" height="6" rx="3"/>
+          </g>
+          <path fill="#1a1715" d="M0 300V236h34v-16h10v16h22l30-26 30 26h16v14h44v-38h8v-14h4v14h20v38h26l24-20 24 20h20v-24h30v34h18v40z"/>
+          <g fill="#ffb45c">
+            <rect x="88" y="246" width="8" height="10"/>
+            <rect x="196" y="234" width="7" height="9"/>
+            <rect x="315" y="248" width="8" height="10"/>
+          </g>
+        </svg>
+        <div class="tally">
+          <p>2 von 3 Ja-Stimmen<small>Eine fehlt noch</small></p>
+          <div class="votes" aria-hidden="true">
+            <span class="vote yes"><svg viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="vote yes"><svg viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+            <span class="vote"></span>
+          </div>
+        </div>
+      </figure>
+    </div>
+
+    <section class="wrap section" id="ablauf" aria-labelledby="ablauf-titel">
+      <div class="section-intro">
+        <h2 id="ablauf-titel">Drei Quests am Tag</h2>
+        <p>Alle drei liegen gleichzeitig bereit, die Reihenfolge wählst du selbst. Je mehr Überwindung, desto mehr Punkte.</p>
+      </div>
+      <ul class="tiers">
+        <li>
+          <div class="points">10<small>Punkte</small></div>
+          <div>
+            <h3>Locker</h3>
+            <p>Geht zwischendurch. Zum Beispiel „Grünes Versteck“: die ruhigste grüne Ecke in deiner Nähe.</p>
+          </div>
+        </li>
+        <li>
+          <div class="points">25<small>Punkte</small></div>
+          <div>
+            <h3>Mutig</h3>
+            <p>Kostet ein bisschen Einsatz. Zum Beispiel „Albumcover“: das Cover für ein Album, das es noch nicht gibt.</p>
+          </div>
+        </li>
+        <li>
+          <div class="points">50<small>Punkte</small></div>
+          <div>
+            <h3>Wild</h3>
+            <p>Plan dafür Zeit ein. Zum Beispiel „Endstation“: bis zur letzten Haltestelle fahren und zeigen, was dort ist.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap section" aria-labelledby="regeln-titel">
+      <div class="section-intro">
+        <h2 id="regeln-titel">Ohne Beweis keine Punkte</h2>
+        <p>Behaupten kann man viel. Bei proofd entscheidet, was die Crew zu sehen bekommt.</p>
+      </div>
+      <dl class="rules">
+        <div>
+          <dt>Foto oder 5 Sekunden Video</dt>
+          <dd>Aufgenommen direkt in der App.</dd>
+        </div>
+        <div>
+          <dt>Die Mehrheit entscheidet</dt>
+          <dd>Die anderen in der Crew bestätigen oder lehnen ab. Für deinen eigenen Beweis stimmst du nicht.</dd>
+        </div>
+        <div>
+          <dt>Nach 24 Stunden zählt er</dt>
+          <dd>Findet sich bis dahin keine Mehrheit, ist der Beweis bestätigt.</dd>
+        </div>
+        <div>
+          <dt>Keine Lust auf eine Quest?</dt>
+          <dd>Du kannst sie tauschen, höchstens zweimal am Tag. Der erste Tausch der Woche ist frei, danach kostet jeder 5 Punkte.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="wrap section" aria-labelledby="crew-titel">
+      <div class="section-intro">
+        <h2 id="crew-titel">Nur deine Leute</h2>
+        <p>Deine Beweise landen bei deiner Crew. Was in deinem Profil erscheint, stellst du selbst ein.</p>
+      </div>
+      <dl class="rules">
+        <div>
+          <dt>Rein nur mit Einladung</dt>
+          <dd>Crews sind privat.</dd>
+        </div>
+        <div>
+          <dt>Rangliste unter euch</dt>
+          <dd>Wochenpunkte und Serien zeigen, wer dranbleibt.</dd>
+        </div>
+        <div>
+          <dt>Melden und blockieren</dt>
+          <dd>Unangemessene Inhalte lassen sich melden, Personen blockieren. <a href="support.html#melden">So geht’s</a></dd>
+        </div>
+      </dl>
+    </section>
   </main>
 
   <footer>
-    <nav class="wrap" aria-label="Rechtliches und Hilfe">
-      <a href="support.html">Support</a>
-      <a href="datenschutz.html">Datenschutz</a>
-      <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="impressum.html">Impressum</a>
-    </nav>
+    <div class="wrap">
+      <nav aria-label="Rechtliches und Hilfe">
+        <a href="support.html">Support</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+        <a href="impressum.html">Impressum</a>
+      </nav>
+      <p class="footer-note">proofd · Kontakt: <a href="mailto:get.proofd.app@gmail.com">get.proofd.app@gmail.com</a></p>
+    </div>
   </footer>
 </body>
 </html>

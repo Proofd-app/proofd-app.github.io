@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0d0d0d">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Impressum von proofd.">
   <title>Impressum – proofd</title>
@@ -12,11 +12,16 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">proofd</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">proofd</a>
+      <nav aria-label="Seiten">
+        <a href="index.html">Startseite</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap narrow page">
     <h1>Impressum</h1>
 
     <h2>Angaben gemäß § 5 DDG</h2>
@@ -27,12 +32,14 @@
   </main>
 
   <footer>
-    <nav class="wrap" aria-label="Rechtliches und Hilfe">
-      <a href="support.html">Support</a>
-      <a href="datenschutz.html">Datenschutz</a>
-      <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="impressum.html" aria-current="page">Impressum</a>
-    </nav>
+    <div class="wrap narrow">
+      <nav aria-label="Rechtliches und Hilfe">
+        <a href="support.html">Support</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+        <a href="impressum.html" aria-current="page">Impressum</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0d0d0d">
   <meta name="referrer" content="no-referrer">
   <meta name="description" content="Hilfe und Kontakt zur App proofd.">
   <title>Support – proofd</title>
@@ -12,11 +12,16 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">proofd</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">proofd</a>
+      <nav aria-label="Seiten">
+        <a href="index.html">Startseite</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap narrow page">
     <h1>Support</h1>
     <p class="lead">Fragen, Fehler oder ein Problem mit deinem Konto? Schreib uns.</p>
 
@@ -25,9 +30,9 @@
       <p class="meta">Hilfreich sind dein Benutzername, dein iPhone-Modell und eine kurze Beschreibung. Schick uns niemals dein Passwort oder deine Codes.</p>
     </div>
 
-    <h2>Häufige Fragen</h2>
+    <h2 class="faq-title">Häufige Fragen</h2>
 
-    <section class="card" id="konto-loeschen">
+    <section class="faq" id="konto-loeschen">
       <h3>Wie lösche ich mein Konto?</h3>
       <p>Direkt in der App:</p>
       <ol>
@@ -38,7 +43,7 @@
       <p>Die Löschung ist sofort wirksam und kann nicht rückgängig gemacht werden. Was dabei entfernt wird, steht in der <a href="datenschutz.html#loeschung">Datenschutzerklärung</a>.</p>
     </section>
 
-    <section class="card" id="anmeldung">
+    <section class="faq" id="anmeldung">
       <h3>Ich komme nicht rein: Passwort oder Zwei-Faktor-Code</h3>
       <ul>
         <li><strong>Passwort vergessen:</strong> Tippe beim Anmelden auf „Passwort vergessen?“. Du bekommst einen Code per E-Mail, der 10 Minuten gültig ist. Schau auch im Spam-Ordner nach.</li>
@@ -48,7 +53,7 @@
       </ul>
     </section>
 
-    <section class="card" id="melden">
+    <section class="faq" id="melden">
       <h3>Wie melde ich Inhalte oder blockiere jemanden?</h3>
       <p>Tippe beim Beweis, bei der Person oder der Crew auf „…“ und wähle „Melden“ oder „Blockieren“.</p>
       <ul>
@@ -61,12 +66,14 @@
   </main>
 
   <footer>
-    <nav class="wrap" aria-label="Rechtliches und Hilfe">
-      <a href="support.html" aria-current="page">Support</a>
-      <a href="datenschutz.html">Datenschutz</a>
-      <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
-      <a href="impressum.html">Impressum</a>
-    </nav>
+    <div class="wrap narrow">
+      <nav aria-label="Rechtliches und Hilfe">
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+        <a href="impressum.html">Impressum</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
