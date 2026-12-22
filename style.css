@@ -616,3 +616,96 @@ figcaption {
     transition: none !important;
   }
 }
+
+/* Platzhalter in den Rechtstexten: vor der Veröffentlichung ersetzen */
+.placeholder {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: #ffe066;
+  color: #1a1400;
+  font-weight: 600;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* „Kurz gesagt“-Box am Anfang der Rechtstexte */
+.short {
+  margin: 28px 0 0;
+  padding: 20px;
+  border: 1px solid var(--hairline-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.short h2 {
+  margin: 0 0 10px;
+  padding: 0;
+  border: 0;
+  font-size: 1.125rem;
+}
+
+.short ul {
+  margin: 0;
+}
+
+.short li:last-child {
+  margin-bottom: 0;
+}
+
+.short .meta {
+  margin: 12px 0 0;
+  font-size: 0.875rem;
+}
+
+.toc[open] summary {
+  border-bottom: 1px solid var(--hairline);
+}
+
+/* Übersicht Zwecke / Rechtsgrundlagen (Datenschutzerklärung Abschnitt 6) */
+.proc {
+  margin: 16px 0 24px;
+}
+
+.proc > div {
+  padding: 20px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.proc > div:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.proc h3 {
+  margin: 0 0 10px;
+  font-size: 1.0625rem;
+}
+
+.proc dl {
+  margin: 0;
+}
+
+.proc dt {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.proc dd {
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 40rem) {
+  .proc dl {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    gap: 8px 16px;
+  }
+
+  .proc dd {
+    margin: 0;
+  }
+}
